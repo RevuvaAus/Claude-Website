@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern, minimal website built with Claude Code." />
+  <title>Claude Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#" class="brand">
+        <span class="brand-mark"></span>
+        <span class="brand-name">Claude<span class="brand-accent">/Web</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Get started</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Built with Claude Code</p>
+        <h1 class="hero-title">
+          Ship beautiful websites <span class="gradient-text">at the speed of thought.</span>
+        </h1>
+        <p class="hero-sub">
+          A clean, modern starter site you can deploy anywhere. No build step,
+          no framework lock-in — just HTML, CSS, and a sprinkle of JavaScript.
+        </p>
+        <div class="hero-actions">
+          <a href="#features" class="btn btn-primary">Explore features</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch &rarr;</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">0kb</span>
+            <span class="stat-label">build size</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100</span>
+            <span class="stat-label">Lighthouse score</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">&lt;1s</span>
+            <span class="stat-label">first paint</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>Everything you need, nothing you don't.</h2>
+        </header>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#9889;</div>
+            <h3>Blazing fast</h3>
+            <p>Static HTML and CSS means instant load times on every device, every network.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#127912;</div>
+            <h3>Beautiful by default</h3>
+            <p>Modern typography, thoughtful spacing, and a refined color palette out of the box.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#128241;</div>
+            <h3>Fully responsive</h3>
+            <p>Looks great on phones, tablets, laptops, and ultrawide displays.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#127769;</div>
+            <h3>Dark mode aware</h3>
+            <p>Respects your system theme and switches automatically — no flicker, no flash.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#128640;</div>
+            <h3>Deploy anywhere</h3>
+            <p>GitHub Pages, Netlify, Vercel, Cloudflare — drop the files and go.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">&#128295;</div>
+            <h3>Easy to customize</h3>
+            <p>Plain HTML/CSS with clear class names. Tweak colors, copy, and layout in minutes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Three steps to live.</h2>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">01</span>
+            <h3>Clone</h3>
+            <p>Grab the repo and open <code>index.html</code> in your browser to preview.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <h3>Customize</h3>
+            <p>Edit copy, swap colors via CSS variables, and add sections that fit your story.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <h3>Deploy</h3>
+            <p>Push to your host of choice. The site is live in seconds — no build pipeline required.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container faq-wrap">
+        <header class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Common questions.</h2>
+        </header>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Do I need Node.js or any build tools?</summary>
+            <p>No. The site is plain HTML, CSS, and a small JavaScript file. Open it directly or serve it with any static file server.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use this for a commercial project?</summary>
+            <p>Yes. Customize the copy and visuals to match your brand and ship.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I change the colors?</summary>
+            <p>All colors live as CSS custom properties at the top of <code>styles.css</code>. Edit a few values to retheme the entire site.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is dark mode supported?</summary>
+            <p>Yes — the site automatically follows your operating system's preference using <code>prefers-color-scheme</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-cta">
+      <div class="container cta-inner">
+        <h2>Ready to build something great?</h2>
+        <p>Fork the repo, make it yours, and ship it today.</p>
+        <a href="mailto:hello@example.com" class="btn btn-primary btn-lg">Say hello</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Claude Website. Built with care.</p>
+      <ul class="footer-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
